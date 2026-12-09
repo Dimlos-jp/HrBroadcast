@@ -62,7 +62,7 @@ with how often it updates, you may not need HrBroadcast.
 
 Tested:
 - Galaxy Watch Ultra, on one Android phone: readings kept arriving with the screen off for 26+ minutes (longest interval 2 seconds)
-- Galaxy Watch 4 (user report): readings kept arriving with the screen off, and the heart rate reached a MacroDroid macro through HR Relay
+- Galaxy Watch 4 and 6 (user report): readings kept arriving with the screen off, and the heart rate reached a MacroDroid macro through HR Relay
 - Receiving the heart rate in HR Relay and a MacroDroid macro via the "Intent Received" trigger
 
 Not tested yet:
